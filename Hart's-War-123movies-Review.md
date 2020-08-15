@@ -14,8 +14,8 @@ It likewise contains an undeterred depiction of the awful prejudice that dirtied
  
 The film has some viable minutes - the court military grouping is sufficiently grasping and the exhibitions, with one pivotal special case, are great. What lets it down are Hoblit's sincerely far off bearing, a screenplay that isn't up to the heaviness of the material hart's war 123movies, and an unfortunately miscast Willis in the focal job. 
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/oub2YWXPV6g" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
- 
+![hart's war 123movies](https://cdn.onebauer.media/one/empire-tmdb/films/10592/images/p5ay5m2w40QZzmRmUO19oJ4QrTk.jpg?quality=50&width=1800&ratio=16-9&resizeStyle=aspectfill&format=jpg)
+
 He basically can't bring either the grit or the pride required by the job, and seeing him perspiring to twist that wild grin into a declaration of emotionless, man's-gotta-do honorability is excruciating to observe. The preposterously false hairpiece doesn't help either. 
  
 Possibly [fascinating](https://en.wikipedia.org/wiki/Hart%27s_War) and not a calamity using any and all means. In any case, it has issues, not the least of which is Willis, who is unconvincing as a military leader who penances himself for his men.
